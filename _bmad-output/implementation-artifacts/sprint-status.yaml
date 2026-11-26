@@ -1,0 +1,114 @@
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created, ready for development
+#   - in-progress: Developer actively working on implementation
+#   - review: Implementation complete, ready for review
+#   - done: Story completed
+
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+
+# Action Item Status:
+#   - open: Committed during a retrospective, not yet addressed
+#   - in-progress: Actively being worked on
+#   - done: Completed
+
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when its first story starts (via build's sprint sync)
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates the next story after the previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+# - Retrospective appends its action items to action_items; the status view surfaces open ones
+generated: 11-26-2026 13:38
+last_updated: 11-26-2026 13:54
+project: HealthDekho - Insurance Management System
+project_key: NOKEY
+tracking_system: file-system
+story_location: C:\Java\CapstoneProject\_bmad-output\implementation-artifacts
+development_status:
+  epic-1: backlog
+  1-1-verify-customer-credentials: backlog
+  1-2-issue-and-validate-jwts: backlog
+  1-3-sign-in-through-the-login-api: backlog
+  1-4-resolve-the-authenticated-customer-identity-server-side: backlog
+  1-5-sign-in-from-the-react-login-page: backlog
+  epic-1-retrospective: optional
+
+  epic-2: backlog
+  2-1-retrieve-the-authenticated-customer-s-policy-summary: backlog
+  2-2-review-policies-on-the-dashboard: backlog
+  epic-2-retrospective: optional
+
+  epic-3: backlog
+  3-1-list-eligible-available-products: backlog
+  3-2-compare-available-products: backlog
+  3-3-load-registration-prefill-for-a-selected-product: backlog
+  3-4-open-the-selected-product-s-prefilled-registration-view: backlog
+  epic-3-retrospective: optional
+
+  epic-4: backlog
+  4-1-build-validated-recommendation-context: backlog
+  4-2-generate-and-validate-advisory-recommendations: backlog
+  4-3-persist-recommendation-audit-records: backlog
+  4-4-expose-recommendation-generation-through-the-authenticated-a: backlog
+  4-5-submit-preferences-and-review-recommendations: backlog
+  4-6-start-registration-from-a-recommendation: backlog
+  epic-4-retrospective: optional
+
+  epic-5: backlog
+  5-1-revalidate-registration-against-customer-and-product-records: backlog
+  5-2-calculate-registration-dates-and-total-payable: backlog
+  5-3-generate-the-premium-installment-schedule: backlog
+  5-4-persist-policy-and-installments-atomically: backlog
+  5-5-mark-a-recommendation-selected-only-after-registration-succe: backlog
+  5-6-submit-policy-registration-from-the-prefilled-form: backlog
+  epic-5-retrospective: optional
+
+  epic-6: backlog
+  6-1-retrieve-owned-policy-and-installment-balances: backlog
+  6-2-review-policy-details-and-installment-schedule: backlog
+  6-3-validate-and-allocate-payment-amounts-deterministically: backlog
+  6-4-commit-per-installment-payments-atomically: backlog
+  6-5-submit-payment-and-review-the-result: backlog
+  epic-6-retrospective: optional
+
+  epic-7: backlog
+  7-1-search-an-authorized-policy-by-identifier: backlog
+  7-2-add-name-and-identifier-plus-dob-search: backlog
+  7-3-index-search-for-efficient-retrieval: backlog
+  epic-7-retrospective: optional
+
+  epic-8: backlog
+  8-1-protect-routes-and-build-the-authenticated-shell: backlog
+  8-2-connect-dashboard-navigation-to-feature-journeys: backlog
+  8-3-search-policies-from-the-react-application: backlog
+  8-4-standardize-accessible-forms-and-feedback: backlog
+  8-5-make-insurance-pages-responsive: backlog
+  8-6-standardize-content-and-financial-formatting: backlog
+  epic-8-retrospective: optional
+
+  epic-9: backlog
+  9-1-verify-jwt-and-data-access-boundaries: backlog
+  9-2-verify-postgresql-schema-integrity: backlog
+  9-3-verify-transactional-policy-registration: backlog
+  9-4-verify-transactional-payment-processing: backlog
+  9-5-verify-premium-calculation-and-status-rules: backlog
+  9-6-verify-ai-recommendation-safety-and-auditability: backlog
+  9-7-verify-safe-api-errors-and-structured-logging: backlog
+  9-8-verify-search-performance-and-bounded-retrieval: backlog
+  9-9-verify-java-21-and-layered-architecture-compliance: backlog
+  9-10-verify-assessment-sample-data: backlog
+  9-11-test-the-customer-discovery-to-registration-journey: backlog
+  9-12-test-the-ai-recommendation-journey-end-to-end: backlog
+  9-13-test-the-premium-payment-journey-end-to-end: backlog
+  9-14-test-policy-search-end-to-end: backlog
+  epic-9-retrospective: optional
